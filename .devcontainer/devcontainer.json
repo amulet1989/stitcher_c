@@ -1,0 +1,20 @@
+{
+	"name": "Inventory Stitcher Dev Container",
+	"build": {
+		"dockerfile": "../Dockerfile"
+	},
+	"runArgs": [
+		"--gpus=all"
+	],
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-vscode.cpptools",
+				"ms-vscode.cmake-tools",
+				"cheshirekow.cmake-format",
+				"twxs.cmake"
+			]
+		}
+	},
+	"postCreateCommand": "cmake -S . -B build"
+}
