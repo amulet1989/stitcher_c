@@ -396,6 +396,12 @@ assert.h
 opencv2/core/cuda.hpp
 /usr/local/include/opencv4/opencv2/opencv2/core/cuda.hpp
 
+/usr/local/include/opencv4/opencv2/cudaimgproc.hpp
+opencv2/core/cuda.hpp
+/usr/local/include/opencv4/opencv2/opencv2/core/cuda.hpp
+opencv2/imgproc.hpp
+/usr/local/include/opencv4/opencv2/opencv2/imgproc.hpp
+
 /usr/local/include/opencv4/opencv2/cudawarping.hpp
 opencv2/core/cuda.hpp
 /usr/local/include/opencv4/opencv2/opencv2/core/cuda.hpp
@@ -1125,6 +1131,8 @@ vector
 -
 string
 -
+mutex
+-
 opencv2/opencv.hpp
 /workspaces/stitcher_c/src/opencv2/opencv.hpp
 opencv2/features2d.hpp
@@ -1133,6 +1141,8 @@ opencv2/cudawarping.hpp
 /workspaces/stitcher_c/src/opencv2/cudawarping.hpp
 opencv2/cudaarithm.hpp
 /workspaces/stitcher_c/src/opencv2/cudaarithm.hpp
+opencv2/cudaimgproc.hpp
+/workspaces/stitcher_c/src/opencv2/cudaimgproc.hpp
 pybind11/pybind11.h
 -
 pybind11/stl.h

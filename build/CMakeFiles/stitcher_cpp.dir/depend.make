@@ -41,6 +41,7 @@ CMakeFiles/stitcher_cpp.dir/src/stitcher_cpp.cpp.o: /usr/local/include/opencv4/o
 CMakeFiles/stitcher_cpp.dir/src/stitcher_cpp.cpp.o: /usr/local/include/opencv4/opencv2/core/version.hpp
 CMakeFiles/stitcher_cpp.dir/src/stitcher_cpp.cpp.o: /usr/local/include/opencv4/opencv2/core/vsx_utils.hpp
 CMakeFiles/stitcher_cpp.dir/src/stitcher_cpp.cpp.o: /usr/local/include/opencv4/opencv2/cudaarithm.hpp
+CMakeFiles/stitcher_cpp.dir/src/stitcher_cpp.cpp.o: /usr/local/include/opencv4/opencv2/cudaimgproc.hpp
 CMakeFiles/stitcher_cpp.dir/src/stitcher_cpp.cpp.o: /usr/local/include/opencv4/opencv2/cudawarping.hpp
 CMakeFiles/stitcher_cpp.dir/src/stitcher_cpp.cpp.o: /usr/local/include/opencv4/opencv2/dnn.hpp
 CMakeFiles/stitcher_cpp.dir/src/stitcher_cpp.cpp.o: /usr/local/include/opencv4/opencv2/dnn/dict.hpp

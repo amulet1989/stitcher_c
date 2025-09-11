@@ -1,0 +1,40 @@
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+.env
+*.log
+*.sqlite3
+
+# === C++ ===
+*.o
+*.obj
+*.so
+*.exe
+*.out
+*.a
+*.lib
+*.dll
+*.dylib
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.user
+*.ncb
+*.sdf
+*.ipch
+*.pch
+*.pdb
+
+# === Generales ===
+.DS_Store
+Thumbs.db
+*.swp

@@ -12,8 +12,8 @@ REDIS_HOST = "localhost"
 REDIS_PORT = 6379
 REDIS_CONTAINER_NAME = "inventory-redis"
 CAMERAS = ["cam0", "cam1"]
-TOP_IMG_PATH = "data/test_top_01.jpg"
-BOTTOM_IMG_PATH = "data/test_bottom_01.jpg"
+TOP_IMG_PATH = "data/test_top_gray2.jpg"
+BOTTOM_IMG_PATH = "data/test_bottom_gray2.jpg"
 INPUT_FPS = 15
 MAX_FRAMES_PER_CAMERA = 45
 
